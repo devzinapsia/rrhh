@@ -2,8 +2,8 @@
 
 {
     "name": "RRHH Base Argentina",
-    "summary": "Base module for Argentina-specific HR features, starting with employee CUIT/CUIL",
-    "version": "19.0.1.0.0",
+    "summary": "Base module for Argentina-specific HR features, such as employee CUIT/CUIL and file number",
+    "version": "19.0.1.1.0",
     "category": "Human Resources",
     "license": "AGPL-3",
     "author": "Zinapsia",

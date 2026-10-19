@@ -29,3 +29,28 @@ msgstr ""
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "\"%(value)s\" is not a valid CUIT/CUIL number."
 msgstr ""
+
+#. module: hr_ar_base
+#: model_terms:ir.ui.view,arch_db:hr_ar_base.hr_kanban_view_employees_inherit_l10n_ar_cuil
+msgid "<i class=\"fa fa-fw me-2 fa-id-card text-primary\" title=\"CUIT/CUIL\"/>"
+msgstr ""
+
+#. module: hr_ar_base
+#: model_terms:ir.ui.view,arch_db:hr_ar_base.hr_kanban_view_employees_inherit_l10n_ar_file_number
+msgid "<i class=\"fa fa-fw me-2 fa-hashtag text-primary\" title=\"File number\"/>"
+msgstr ""
+
+#. module: hr_ar_base
+#: model:ir.model.fields,field_description:hr_ar_base.field_hr_employee__l10n_ar_file_number
+msgid "File number"
+msgstr ""
+
+#. module: hr_ar_base
+#: code:addons/hr_ar_base/models/hr_employee_file_number.py:0
+msgid "The file number must be a positive number."
+msgstr ""
+
+#. module: hr_ar_base
+#: model:ir.model.constraint,message:hr_ar_base.constraint_hr_employee_l10n_ar_file_number_company_uniq
+msgid "This file number is already assigned to another employee of the same company."
+msgstr ""

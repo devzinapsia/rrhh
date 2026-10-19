@@ -48,4 +48,51 @@
         </field>
     </record>
 
+    <record id="view_employee_form_inherit_l10n_ar_file_number" model="ir.ui.view">
+        <field name="name">hr.employee.form.inherit.l10n.ar.file.number</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='work_information']//field[@name='department_id']" position="before">
+                <field name="l10n_ar_file_number" options="{'enable_formatting': false}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_kanban_view_employees_inherit_l10n_ar_file_number" model="ir.ui.view">
+        <field name="name">hr.employee.kanban.inherit.l10n.ar.file.number</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.hr_kanban_view_employees"/>
+        <field name="arch" type="xml">
+            <div t-if="record.job_title.raw_value" position="after">
+                <div t-if="record.l10n_ar_file_number.raw_value" class="text-truncate">
+                    <i class="fa fa-fw me-2 fa-hashtag text-primary" title="File number"/>
+                    <field name="l10n_ar_file_number" options="{'enable_formatting': false}"/>
+                </div>
+            </div>
+        </field>
+    </record>
+
+    <record id="view_employee_tree_inherit_l10n_ar_file_number" model="ir.ui.view">
+        <field name="name">hr.employee.list.inherit.l10n.ar.file.number</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="before">
+                <field name="l10n_ar_file_number" optional="hide" options="{'enable_formatting': false}"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_employee_filter_inherit_l10n_ar_file_number" model="ir.ui.view">
+        <field name="name">hr.employee.search.inherit.l10n.ar.file.number</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_filter"/>
+        <field name="arch" type="xml">
+            <field name="department_id" position="before">
+                <field name="l10n_ar_file_number"/>
+            </field>
+        </field>
+    </record>
+
 </odoo>
