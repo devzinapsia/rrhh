@@ -19,16 +19,19 @@ msgid "CUIT/CUIL"
 msgstr "CUIL/CUIT"
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "Duplicate CUIT/CUIL"
 msgstr "CUIL/CUIT duplicado"
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "Employee %(employee)s already has this CUIT/CUIL."
 msgstr "El empleado %(employee)s ya tiene este CUIL/CUIT."
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "\"%(value)s\" is not a valid CUIT/CUIL number."
 msgstr "\"%(value)s\" no es un CUIL/CUIT válido."
@@ -49,6 +52,7 @@ msgid "File number"
 msgstr "Número de legajo"
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_file_number.py:0
 msgid "The file number must be a positive number."
 msgstr "El número de legajo debe ser un número positivo."
