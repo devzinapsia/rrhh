@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0\n"
+"Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Language: es_AR\n"
 "MIME-Version: 1.0\n"
@@ -19,29 +19,32 @@ msgid "CUIT/CUIL"
 msgstr "CUIL/CUIT"
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "Duplicate CUIT/CUIL"
 msgstr "CUIL/CUIT duplicado"
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "Employee %(employee)s already has this CUIT/CUIL."
 msgstr "El empleado %(employee)s ya tiene este CUIL/CUIT."
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_cuit.py:0
 msgid "\"%(value)s\" is not a valid CUIT/CUIL number."
 msgstr "\"%(value)s\" no es un CUIL/CUIT válido."
 
 #. module: hr_ar_base
 #: model_terms:ir.ui.view,arch_db:hr_ar_base.hr_kanban_view_employees_inherit_l10n_ar_cuil
-msgid "<i class=\"fa fa-fw me-2 fa-id-card text-primary\" title=\"CUIT/CUIL\"/>"
-msgstr "<i class=\"fa fa-fw me-2 fa-id-card text-primary\" title=\"CUIL/CUIT\"/>"
+msgid "<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"badge\" title=\"CUIT/CUIL\"/>"
+msgstr "<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"badge\" title=\"CUIL/CUIT\"/>"
 
 #. module: hr_ar_base
 #: model_terms:ir.ui.view,arch_db:hr_ar_base.hr_kanban_view_employees_inherit_l10n_ar_file_number
-msgid "<i class=\"fa fa-fw me-2 fa-hashtag text-primary\" title=\"File number\"/>"
-msgstr "<i class=\"fa fa-fw me-2 fa-hashtag text-primary\" title=\"Número de legajo\"/>"
+msgid "<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"tag\" title=\"File number\"/>"
+msgstr "<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"tag\" title=\"Número de legajo\"/>"
 
 #. module: hr_ar_base
 #: model:ir.model.fields,field_description:hr_ar_base.field_hr_employee__l10n_ar_file_number
@@ -49,6 +52,7 @@ msgid "File number"
 msgstr "Número de legajo"
 
 #. module: hr_ar_base
+#. odoo-python
 #: code:addons/hr_ar_base/models/hr_employee_file_number.py:0
 msgid "The file number must be a positive number."
 msgstr "El número de legajo debe ser un número positivo."

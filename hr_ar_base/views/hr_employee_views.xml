@@ -6,7 +6,7 @@
         <field name="model">hr.employee</field>
         <field name="inherit_id" ref="hr.view_employee_form"/>
         <field name="arch" type="xml">
-            <field name="ssnid" position="after">
+            <field name="identification_id" position="after">
                 <field name="l10n_ar_cuil"/>
             </field>
         </field>
@@ -19,7 +19,7 @@
         <field name="arch" type="xml">
             <div t-if="record.job_title.raw_value" position="after">
                 <div t-if="record.l10n_ar_cuil.raw_value" class="text-truncate">
-                    <i class="fa fa-fw me-2 fa-id-card text-primary" title="CUIT/CUIL"/>
+                    <i class="oi oi-fw oi-filled me-2 text-primary" data-icon="badge" title="CUIT/CUIL"/>
                     <field name="l10n_ar_cuil"/>
                 </div>
             </div>
@@ -42,7 +42,7 @@
         <field name="model">hr.employee</field>
         <field name="inherit_id" ref="hr.view_employee_filter"/>
         <field name="arch" type="xml">
-            <field name="department_id" position="after">
+            <field name="name" position="after">
                 <field name="l10n_ar_cuil"/>
             </field>
         </field>
@@ -66,7 +66,7 @@
         <field name="arch" type="xml">
             <div t-if="record.job_title.raw_value" position="after">
                 <div t-if="record.l10n_ar_file_number.raw_value" class="text-truncate">
-                    <i class="fa fa-fw me-2 fa-hashtag text-primary" title="File number"/>
+                    <i class="oi oi-fw me-2 text-primary" data-icon="tag" title="File number"/>
                     <field name="l10n_ar_file_number" options="{'enable_formatting': false}"/>
                 </div>
             </div>
@@ -89,7 +89,7 @@
         <field name="model">hr.employee</field>
         <field name="inherit_id" ref="hr.view_employee_filter"/>
         <field name="arch" type="xml">
-            <field name="department_id" position="before">
+            <field name="name" position="after">
                 <field name="l10n_ar_file_number"/>
             </field>
         </field>

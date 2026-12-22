@@ -5,7 +5,7 @@ from odoo.exceptions import ValidationError
 
 
 class HrVersion(models.Model):
-    # `identification_id`/`ssnid`/`passport_id` live here too (hr.employee
+    # `identification_id`/`passport_id` live here too (hr.employee
     # exposes them via `_inherits`), so the Argentine CUIT/CUIL follows the
     # same pattern instead of living directly on hr.employee.
     _inherit = "hr.version"
